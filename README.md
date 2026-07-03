@@ -217,9 +217,6 @@ scikit-learn
 
 **Muhammed Anshif**
 
-Roll No: **9**
-
-Academic Year: **2025–26**
 
 ---
 
